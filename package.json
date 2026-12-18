@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "A colorful Dracula theme for the OpenCode desktop app",
   "license": "MIT",
-  "repository": "github:AaronFeledy/opencode-dracula-vivid",
+  "repository": "github:babico/opencode-dracula-vivid",
   "exports": {
     "./gui-experimental": "./gui-experimental.cjs"
   }
